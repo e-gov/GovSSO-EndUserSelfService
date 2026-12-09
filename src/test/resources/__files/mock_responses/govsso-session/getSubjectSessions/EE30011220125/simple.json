@@ -1,0 +1,26 @@
+[
+  {
+    "session_id": "ef82951a-6133-4ee1-87ea-f17cd4b468d1",
+    "authenticated_at": "2026-12-09T10:00:00Z",
+    "ip_infos": [
+      {
+        "ip_address": "1.1.1.1",
+        "country": "EE"
+      }
+    ],
+    "user_agent": "The User-Agent",
+    "os": "Ubuntu",
+    "browser": "Firefox",
+    "services": [
+      {
+        "client_names": {
+          "et": "service (et)",
+          "en": "service (en)"
+        },
+        "authenticated_at": "2026-12-09T11:00:00Z",
+        "expires_at": "2026-12-09T13:00:00Z",
+        "last_updated_at": "2026-12-09T12:00:00Z"
+      }
+    ]
+  }
+]

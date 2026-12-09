@@ -6,6 +6,7 @@ import io.netty.handler.ssl.SslContextBuilder;
 import lombok.SneakyThrows;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.http.HttpHeaders;
 import org.springframework.http.client.reactive.ReactorClientHttpConnector;
 import org.springframework.http.codec.json.JacksonJsonDecoder;
 import org.springframework.web.reactive.function.client.ExchangeFilterFunction;
@@ -41,6 +42,7 @@ public class GovssoSessionRestConfiguration {
                 .secure(sslProviderBuilder -> sslProviderBuilder.sslContext(sslContext));
         return WebClient.builder()
                 .baseUrl(properties.baseUrl().toString())
+                .defaultHeader(HttpHeaders.AUTHORIZATION, "Bearer " + properties.apiKey())
                 .clientConnector(new ReactorClientHttpConnector(httpClient))
                 .codecs(configurer -> {
                     configurer.defaultCodecs().jacksonJsonDecoder(

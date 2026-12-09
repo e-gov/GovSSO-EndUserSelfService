@@ -59,6 +59,7 @@ GovSSO end user self-service provides an overview of end user's active sessions 
 | `govsso-enduserselfservice.govsso-session.tls.trust-store` | Yes | Location of trust-store, containing trust anchors (CA or end-entity certificates) for verifying TLS connections to GovSSO Session. | `classpath:path/to/trust-store.p12` or `file:/path/to/trust-store.p12` |
 | `govsso-enduserselfservice.govsso-session.tls.trust-store-password` | Yes | Trust-store password. | `changeit` |
 | `govsso-enduserselfservice.govsso-session.tls.trust-store-type` | No | Trust-store type. If not provided, defaults to `PKCS12`. | `PKCS12` |
+| `govsso-enduserselfservice.govsso-session.apiKey` | Yes | The API key used to authenticate requests to GovSSO Session | `secret` |
 
 ### Integration with TARA
 

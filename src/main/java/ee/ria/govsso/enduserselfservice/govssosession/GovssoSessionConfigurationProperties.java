@@ -13,7 +13,8 @@ import java.net.URL;
 @ConfigurationProperties("govsso-enduserselfservice.govsso-session")
 public record GovssoSessionConfigurationProperties(
         @NotNull URL baseUrl,
-        @NotNull Tls tls
+        @NotNull Tls tls,
+        @NotBlank String apiKey
 ) {
 
     @Validated
