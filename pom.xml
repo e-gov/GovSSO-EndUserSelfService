@@ -30,7 +30,7 @@
         <imageName>${project.artifactId}:latest</imageName>
         <githubMirror>https://github.com</githubMirror>
 
-        <elastic-apm.version>1.57.1</elastic-apm.version>
+        <elastic-apm.version>1.57.2</elastic-apm.version>
         <flag-icons.version>7.6.0</flag-icons.version><!-- Keep in sync with the versioned flag-icons path used in main.js -->
         <ignite.version>2.18.0</ignite.version>
         <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
